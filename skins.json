@@ -1,0 +1,602 @@
+[
+ {
+  "number": 1,
+  "name": "Dave",
+  "file": "bot_001.png",
+  "model": "classic"
+ },
+ {
+  "number": 2,
+  "name": "Kevin",
+  "file": "bot_002.png",
+  "model": "classic"
+ },
+ {
+  "number": 3,
+  "name": "Mike",
+  "file": "bot_003.png",
+  "model": "classic"
+ },
+ {
+  "number": 4,
+  "name": "Sticky",
+  "file": "bot_004.png",
+  "model": "classic"
+ },
+ {
+  "number": 5,
+  "name": "Bolt",
+  "file": "bot_005.png",
+  "model": "classic"
+ },
+ {
+  "number": 6,
+  "name": "Bot006",
+  "file": "bot_006.png",
+  "model": "classic"
+ },
+ {
+  "number": 7,
+  "name": "Bot007",
+  "file": "bot_007.png",
+  "model": "classic"
+ },
+ {
+  "number": 8,
+  "name": "Bot008",
+  "file": "bot_008.png",
+  "model": "classic"
+ },
+ {
+  "number": 9,
+  "name": "Bot009",
+  "file": "bot_009.png",
+  "model": "classic"
+ },
+ {
+  "number": 10,
+  "name": "Bot010",
+  "file": "bot_010.png",
+  "model": "classic"
+ },
+ {
+  "number": 11,
+  "name": "Bot011",
+  "file": "bot_011.png",
+  "model": "classic"
+ },
+ {
+  "number": 12,
+  "name": "Bot012",
+  "file": "bot_012.png",
+  "model": "classic"
+ },
+ {
+  "number": 13,
+  "name": "Bot013",
+  "file": "bot_013.png",
+  "model": "classic"
+ },
+ {
+  "number": 14,
+  "name": "Bot014",
+  "file": "bot_014.png",
+  "model": "classic"
+ },
+ {
+  "number": 15,
+  "name": "Bot015",
+  "file": "bot_015.png",
+  "model": "classic"
+ },
+ {
+  "number": 16,
+  "name": "Bot016",
+  "file": "bot_016.png",
+  "model": "classic"
+ },
+ {
+  "number": 17,
+  "name": "Bot017",
+  "file": "bot_017.png",
+  "model": "classic"
+ },
+ {
+  "number": 18,
+  "name": "Bot018",
+  "file": "bot_018.png",
+  "model": "classic"
+ },
+ {
+  "number": 19,
+  "name": "Bot019",
+  "file": "bot_019.png",
+  "model": "classic"
+ },
+ {
+  "number": 20,
+  "name": "Bot020",
+  "file": "bot_020.png",
+  "model": "classic"
+ },
+ {
+  "number": 21,
+  "name": "Bot021",
+  "file": "bot_021.png",
+  "model": "classic"
+ },
+ {
+  "number": 22,
+  "name": "Bot022",
+  "file": "bot_022.png",
+  "model": "classic"
+ },
+ {
+  "number": 23,
+  "name": "Bot023",
+  "file": "bot_023.png",
+  "model": "classic"
+ },
+ {
+  "number": 24,
+  "name": "Bot024",
+  "file": "bot_024.png",
+  "model": "classic"
+ },
+ {
+  "number": 25,
+  "name": "Bot025",
+  "file": "bot_025.png",
+  "model": "classic"
+ },
+ {
+  "number": 26,
+  "name": "Bot026",
+  "file": "bot_026.png",
+  "model": "classic"
+ },
+ {
+  "number": 27,
+  "name": "Bot027",
+  "file": "bot_027.png",
+  "model": "classic"
+ },
+ {
+  "number": 28,
+  "name": "Bot028",
+  "file": "bot_028.png",
+  "model": "classic"
+ },
+ {
+  "number": 29,
+  "name": "Bot029",
+  "file": "bot_029.png",
+  "model": "classic"
+ },
+ {
+  "number": 30,
+  "name": "Bot030",
+  "file": "bot_030.png",
+  "model": "classic"
+ },
+ {
+  "number": 31,
+  "name": "Bot031",
+  "file": "bot_031.png",
+  "model": "classic"
+ },
+ {
+  "number": 32,
+  "name": "Bot032",
+  "file": "bot_032.png",
+  "model": "classic"
+ },
+ {
+  "number": 33,
+  "name": "Bot033",
+  "file": "bot_033.png",
+  "model": "classic"
+ },
+ {
+  "number": 34,
+  "name": "Bot034",
+  "file": "bot_034.png",
+  "model": "classic"
+ },
+ {
+  "number": 35,
+  "name": "Bot035",
+  "file": "bot_035.png",
+  "model": "classic"
+ },
+ {
+  "number": 36,
+  "name": "Bot036",
+  "file": "bot_036.png",
+  "model": "classic"
+ },
+ {
+  "number": 37,
+  "name": "Bot037",
+  "file": "bot_037.png",
+  "model": "classic"
+ },
+ {
+  "number": 38,
+  "name": "Bot038",
+  "file": "bot_038.png",
+  "model": "classic"
+ },
+ {
+  "number": 39,
+  "name": "Bot039",
+  "file": "bot_039.png",
+  "model": "classic"
+ },
+ {
+  "number": 40,
+  "name": "Bot040",
+  "file": "bot_040.png",
+  "model": "classic"
+ },
+ {
+  "number": 41,
+  "name": "Bot041",
+  "file": "bot_041.png",
+  "model": "classic"
+ },
+ {
+  "number": 42,
+  "name": "Bot042",
+  "file": "bot_042.png",
+  "model": "classic"
+ },
+ {
+  "number": 43,
+  "name": "Bot043",
+  "file": "bot_043.png",
+  "model": "classic"
+ },
+ {
+  "number": 44,
+  "name": "Bot044",
+  "file": "bot_044.png",
+  "model": "classic"
+ },
+ {
+  "number": 45,
+  "name": "Bot045",
+  "file": "bot_045.png",
+  "model": "classic"
+ },
+ {
+  "number": 46,
+  "name": "Bot046",
+  "file": "bot_046.png",
+  "model": "classic"
+ },
+ {
+  "number": 47,
+  "name": "Bot047",
+  "file": "bot_047.png",
+  "model": "classic"
+ },
+ {
+  "number": 48,
+  "name": "Bot048",
+  "file": "bot_048.png",
+  "model": "classic"
+ },
+ {
+  "number": 49,
+  "name": "Bot049",
+  "file": "bot_049.png",
+  "model": "classic"
+ },
+ {
+  "number": 50,
+  "name": "Bot050",
+  "file": "bot_050.png",
+  "model": "classic"
+ },
+ {
+  "number": 51,
+  "name": "Bot051",
+  "file": "bot_051.png",
+  "model": "classic"
+ },
+ {
+  "number": 52,
+  "name": "Bot052",
+  "file": "bot_052.png",
+  "model": "classic"
+ },
+ {
+  "number": 53,
+  "name": "Bot053",
+  "file": "bot_053.png",
+  "model": "classic"
+ },
+ {
+  "number": 54,
+  "name": "Bot054",
+  "file": "bot_054.png",
+  "model": "classic"
+ },
+ {
+  "number": 55,
+  "name": "Bot055",
+  "file": "bot_055.png",
+  "model": "classic"
+ },
+ {
+  "number": 56,
+  "name": "Bot056",
+  "file": "bot_056.png",
+  "model": "classic"
+ },
+ {
+  "number": 57,
+  "name": "Bot057",
+  "file": "bot_057.png",
+  "model": "classic"
+ },
+ {
+  "number": 58,
+  "name": "Bot058",
+  "file": "bot_058.png",
+  "model": "classic"
+ },
+ {
+  "number": 59,
+  "name": "Bot059",
+  "file": "bot_059.png",
+  "model": "classic"
+ },
+ {
+  "number": 60,
+  "name": "Bot060",
+  "file": "bot_060.png",
+  "model": "classic"
+ },
+ {
+  "number": 61,
+  "name": "Bot061",
+  "file": "bot_061.png",
+  "model": "classic"
+ },
+ {
+  "number": 62,
+  "name": "Bot062",
+  "file": "bot_062.png",
+  "model": "classic"
+ },
+ {
+  "number": 63,
+  "name": "Bot063",
+  "file": "bot_063.png",
+  "model": "classic"
+ },
+ {
+  "number": 64,
+  "name": "Bot064",
+  "file": "bot_064.png",
+  "model": "classic"
+ },
+ {
+  "number": 65,
+  "name": "Bot065",
+  "file": "bot_065.png",
+  "model": "classic"
+ },
+ {
+  "number": 66,
+  "name": "Bot066",
+  "file": "bot_066.png",
+  "model": "classic"
+ },
+ {
+  "number": 67,
+  "name": "Bot067",
+  "file": "bot_067.png",
+  "model": "classic"
+ },
+ {
+  "number": 68,
+  "name": "Bot068",
+  "file": "bot_068.png",
+  "model": "classic"
+ },
+ {
+  "number": 69,
+  "name": "Bot069",
+  "file": "bot_069.png",
+  "model": "classic"
+ },
+ {
+  "number": 70,
+  "name": "Bot070",
+  "file": "bot_070.png",
+  "model": "classic"
+ },
+ {
+  "number": 71,
+  "name": "Bot071",
+  "file": "bot_071.png",
+  "model": "classic"
+ },
+ {
+  "number": 72,
+  "name": "Bot072",
+  "file": "bot_072.png",
+  "model": "classic"
+ },
+ {
+  "number": 73,
+  "name": "Bot073",
+  "file": "bot_073.png",
+  "model": "classic"
+ },
+ {
+  "number": 74,
+  "name": "Bot074",
+  "file": "bot_074.png",
+  "model": "classic"
+ },
+ {
+  "number": 75,
+  "name": "Bot075",
+  "file": "bot_075.png",
+  "model": "classic"
+ },
+ {
+  "number": 76,
+  "name": "Bot076",
+  "file": "bot_076.png",
+  "model": "classic"
+ },
+ {
+  "number": 77,
+  "name": "Bot077",
+  "file": "bot_077.png",
+  "model": "classic"
+ },
+ {
+  "number": 78,
+  "name": "Bot078",
+  "file": "bot_078.png",
+  "model": "classic"
+ },
+ {
+  "number": 79,
+  "name": "Bot079",
+  "file": "bot_079.png",
+  "model": "classic"
+ },
+ {
+  "number": 80,
+  "name": "Bot080",
+  "file": "bot_080.png",
+  "model": "classic"
+ },
+ {
+  "number": 81,
+  "name": "Bot081",
+  "file": "bot_081.png",
+  "model": "classic"
+ },
+ {
+  "number": 82,
+  "name": "Bot082",
+  "file": "bot_082.png",
+  "model": "classic"
+ },
+ {
+  "number": 83,
+  "name": "Bot083",
+  "file": "bot_083.png",
+  "model": "classic"
+ },
+ {
+  "number": 84,
+  "name": "Bot084",
+  "file": "bot_084.png",
+  "model": "classic"
+ },
+ {
+  "number": 85,
+  "name": "Bot085",
+  "file": "bot_085.png",
+  "model": "classic"
+ },
+ {
+  "number": 86,
+  "name": "Bot086",
+  "file": "bot_086.png",
+  "model": "classic"
+ },
+ {
+  "number": 87,
+  "name": "Bot087",
+  "file": "bot_087.png",
+  "model": "classic"
+ },
+ {
+  "number": 88,
+  "name": "Bot088",
+  "file": "bot_088.png",
+  "model": "classic"
+ },
+ {
+  "number": 89,
+  "name": "Bot089",
+  "file": "bot_089.png",
+  "model": "classic"
+ },
+ {
+  "number": 90,
+  "name": "Bot090",
+  "file": "bot_090.png",
+  "model": "classic"
+ },
+ {
+  "number": 91,
+  "name": "Bot091",
+  "file": "bot_091.png",
+  "model": "classic"
+ },
+ {
+  "number": 92,
+  "name": "Bot092",
+  "file": "bot_092.png",
+  "model": "classic"
+ },
+ {
+  "number": 93,
+  "name": "Bot093",
+  "file": "bot_093.png",
+  "model": "classic"
+ },
+ {
+  "number": 94,
+  "name": "Bot094",
+  "file": "bot_094.png",
+  "model": "classic"
+ },
+ {
+  "number": 95,
+  "name": "Bot095",
+  "file": "bot_095.png",
+  "model": "classic"
+ },
+ {
+  "number": 96,
+  "name": "Bot096",
+  "file": "bot_096.png",
+  "model": "classic"
+ },
+ {
+  "number": 97,
+  "name": "Bot097",
+  "file": "bot_097.png",
+  "model": "classic"
+ },
+ {
+  "number": 98,
+  "name": "Bot098",
+  "file": "bot_098.png",
+  "model": "classic"
+ },
+ {
+  "number": 99,
+  "name": "Bot099",
+  "file": "bot_099.png",
+  "model": "classic"
+ },
+ {
+  "number": 100,
+  "name": "Bot100",
+  "file": "bot_100.png",
+  "model": "classic"
+ }
+]
